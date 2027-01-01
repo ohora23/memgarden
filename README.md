@@ -75,6 +75,8 @@ Every one of those stores what **was** true. What none of them holds is what is 
 
 Requires Rust and a running [Ollama](https://ollama.com) with an extraction model (default `qwen3-14b-nothink`, a 16 GB card; 12 GB and 8 GB options in [What GPU it needs](#what-gpu-it-needs)).
 
+No spare GPU on the workstation? Extraction can run on another machine's llama.cpp server through a small Ollama-API shim, with the local Ollama as fallback — see [docs/example-remote-llamacpp.md](docs/example-remote-llamacpp.md).
+
 ```bash
 cargo install --path crates/memgardend --bin memgardend    # the daemon
 cargo install --path crates/memgarden-cli --bin memgarden  # the hook binary
